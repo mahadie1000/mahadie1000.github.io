@@ -1,2 +1,3 @@
 google.com, pub-9000873879526940, DIRECT, f08c47fec0942fa0
 vungle.com, 6ae3138e072353e2c43c105e, DIRECT, c107d686becd2d77
+inmobi.com, da457e57a04d45bc85a19e95c13bc779, DIRECT, 83e75a7ae333ca9d
